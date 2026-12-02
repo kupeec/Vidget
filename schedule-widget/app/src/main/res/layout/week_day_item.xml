@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+    <TextView android:id="@+id/week_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ПН" android:textColor="#8292A7" android:textSize="9sp" />
+    <TextView android:id="@+id/week_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2" android:textColor="#F3F6FA" android:textSize="12sp" android:textStyle="bold" android:layout_marginTop="3dp" />
+    <TextView android:id="@+id/week_dot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#62D6B0" android:textSize="12sp" android:layout_marginTop="-4dp" />
+</LinearLayout>

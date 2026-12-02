@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/widget_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/date_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ПОНЕДЕЛЬНИК, 2 ДЕКАБРЯ" android:textColor="@color/text_muted" android:textSize="10sp" android:letterSpacing="0.08" />
+            <TextView android:id="@+id/day_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2 декабря" android:textColor="@color/text_main" android:textSize="24sp" android:textStyle="bold" />
+        </LinearLayout>
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="СВОБОДЕН" android:textColor="@color/accent_green" android:textSize="10sp" android:textStyle="bold" android:padding="8dp" android:background="@drawable/status_background" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/next_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="СЛЕДУЮЩЕЕ СОБЫТИЕ" android:textColor="@color/text_muted" android:textSize="10sp" android:letterSpacing="0.08" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/event_background" android:padding="10dp">
+        <View android:layout_width="3dp" android:layout_height="36dp" android:background="@color/accent_blue" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+            <TextView android:id="@+id/event_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Нет ближайших событий" android:textColor="@color/text_main" android:textSize="13sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/event_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Можно отдыхать" android:textColor="@color/text_muted" android:textSize="11sp" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <TextView android:id="@+id/add_button" android:layout_width="34dp" android:layout_height="34dp" android:gravity="center" android:text="+" android:textColor="@color/text_main" android:textSize="23sp" android:background="@drawable/add_background" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/week_strip" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="10dp" android:gravity="center_vertical" android:orientation="horizontal" />
+</LinearLayout>
