@@ -38,8 +38,6 @@ class ScheduleWidgetProvider : AppWidgetProvider() {
             val events = CalendarRepository.events(context, now, 7)
             val next = events.firstOrNull { it.end >= now }
             val day = Calendar.getInstance()
-            val dateTitle = SimpleDateFormat("EEEE, d MMMM", Locale("ru")).format(Date(now)).uppercase(Locale("ru"))
-            views.setTextViewText(R.id.date_title, dateTitle)
             views.setTextViewText(R.id.day_number, SimpleDateFormat("d MMMM", Locale("ru")).format(Date(now)))
 
             if (!CalendarRepository.hasPermission(context)) {
